@@ -4,7 +4,7 @@
 
 Created and maintained by **Abhijay Panwar**.
 
-[Website](https://linux-cmd.github.io/personal-navigator/) · [Download latest release](https://github.com/linux-cmd/personal-navigator/releases/latest) · [Install guide](docs/INSTALLATION.md) · [Report a bug](https://github.com/linux-cmd/personal-navigator/issues/new/choose)
+[Website](https://linux-cmd.github.io/personal-navigator/) · [Download latest release](https://github.com/linux-cmd/personal-navigator/releases/latest) · [Install guide](docs/INSTALLATION.md) · [Report a bug](https://github.com/linux-cmd/personal-navigator/issues/new/choose) · [Devpost project](https://devpost.com/software/personal-navigator)
 
 ![Screenshot of the Personal Navigator interface](website/assets/app-preview.png)
 
