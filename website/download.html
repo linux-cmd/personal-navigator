@@ -29,7 +29,7 @@
       <div class="panel">
         <h2>Windows 10/11 · x64</h2>
         <p data-download-note>
-          Loading the latest verified installer from GitHub Releases.
+          Get the current stable Windows installer from GitHub Releases.
         </p>
         <a
           data-latest-download
@@ -38,11 +38,11 @@
           ><span data-download-label>View Windows installer</span></a
         >
         <p>
-          <span id="release-version">Latest stable</span> ·
-          <span id="release-size"></span> · <span data-release-date></span>
+          <span id="release-version">Latest stable</span>
+          <span id="release-size"></span> <span data-release-date></span>
         </p>
         <p><strong data-release-file></strong></p>
-        <p>SHA-256: <code data-release-checksum>Loading...</code></p>
+        <p>SHA-256: <code data-release-checksum>See SHA256SUMS.txt in the GitHub release</code></p>
       </div>
       <h2>Install in four steps</h2>
       <ol>
@@ -53,12 +53,16 @@
         <li>
           Choose optional desktop and startup shortcuts, then select Install.
         </li>
-        <li>Launch the app and press <code>Ctrl+Alt+Space</code>.</li>
+        <li>
+          Create <code>%USERPROFILE%\Personal</code> and place the projects you
+          want to index inside it. Launch the app and press <code>Ctrl+Alt+Space</code>.
+        </li>
       </ol>
       <h2>Safety and upgrades</h2>
       <p>
-        Current builds are unsigned and Windows SmartScreen may warn. Verify the
-        SHA-256 value above. Running a newer installer upgrades the existing
+        The setup wizard requests administrator permission. Current builds are
+        unsigned, so Windows SmartScreen may warn. Compare the download against
+        SHA256SUMS.txt from the same release before running it. A newer installer upgrades the existing
         installation while preserving settings. Uninstall through Windows
         Settings or the Start menu.
       </p>
