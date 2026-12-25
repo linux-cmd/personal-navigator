@@ -707,14 +707,14 @@ footer > div {
   display: flex;
   gap: 24px;
 }
-.reveal {
+.animate-reveal .reveal {
   opacity: 0;
   transform: translateY(18px);
   transition:
     opacity 0.7s ease,
     transform 0.7s ease;
 }
-.reveal.visible {
+.animate-reveal .reveal.visible {
   opacity: 1;
   transform: none;
 }
@@ -916,5 +916,21 @@ footer > div {
   }
   .nav nav a {
     font-size: 13px;
+  }
+}
+
+/* Long release checksums and filenames must fit narrow screens. */
+.subpage code,
+.subpage pre,
+.subpage [data-release-file],
+.subpage .release-card {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 620px) {
+  footer > div {
+    flex-wrap: wrap;
+    max-width: 100%;
+    justify-content: center;
+    gap: 10px 16px;
   }
 }
