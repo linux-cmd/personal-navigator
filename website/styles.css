@@ -707,14 +707,14 @@ footer > div {
   display: flex;
   gap: 24px;
 }
-.reveal {
+.animate-reveal .reveal {
   opacity: 0;
   transform: translateY(18px);
   transition:
     opacity 0.7s ease,
     transform 0.7s ease;
 }
-.reveal.visible {
+.animate-reveal .reveal.visible {
   opacity: 1;
   transform: none;
 }
